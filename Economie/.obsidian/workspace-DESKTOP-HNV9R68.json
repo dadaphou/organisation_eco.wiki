@@ -1,0 +1,325 @@
+{
+  "main": {
+    "id": "13d97d876e3d7724",
+    "type": "split",
+    "children": [
+      {
+        "id": "1bb1aab1dc5b93bd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fe1eba5a870b961e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Travaux/Modalités d’évaluation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Modalités d’évaluation"
+            }
+          },
+          {
+            "id": "70d75f9b8b899358",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Les biens culturels.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Les biens culturels"
+            }
+          },
+          {
+            "id": "c58d4ad4011ca2c1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Les biens culturels industrialisés.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Les biens culturels industrialisés"
+            }
+          },
+          {
+            "id": "68c2e39c229833e6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Naissance de l'économie de la culture.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Naissance de l'économie de la culture"
+            }
+          },
+          {
+            "id": "400b30fb9c438b80",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Les deux principaux marchés des biens culturels.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Les deux principaux marchés des biens culturels"
+            }
+          },
+          {
+            "id": "dd8b7648542e0ce5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Types de biens culturels.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Types de biens culturels"
+            }
+          },
+          {
+            "id": "d316dde0e30a4b70",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Avant l'économie de la culture.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Avant l'économie de la culture"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2796ff3ed7aa6e7a",
+    "type": "split",
+    "children": [
+      {
+        "id": "82a0021f85570735",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6f691754fd508ffb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8a2be30d69cda24c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e734a37fb0ce3e59",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 276.5
+  },
+  "right": {
+    "id": "5e0000fa53af7a5b",
+    "type": "split",
+    "children": [
+      {
+        "id": "8601eceefaba2758",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cd31cd226b82baea",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Untitled.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Untitled"
+            }
+          },
+          {
+            "id": "957c963d69e98d4a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Untitled.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Untitled"
+            }
+          },
+          {
+            "id": "1243d21bde08fb35",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "cd39219068ad215d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "0a1b1a1120adec59",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Untitled.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Untitled"
+            }
+          },
+          {
+            "id": "7dc85d282ceaf554",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "L’argent et la créativité/Qu'est-ce qu'est l'économie.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Footnotes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "fe1eba5a870b961e",
+  "lastOpenFiles": [
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Les mutations récentes du capitalisme culturel/Notions du capitalisme.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Les mutations récentes du capitalisme culturel/a) Les mutations récentes du capitalisme créatif.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/L’argent et la créativité/Les deux principaux marchés des biens culturels.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Les mutations récentes du capitalisme culturel/Éléments caractéristiques de l'économie capitaliste.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/L’argent et la créativité/e) L'argent et la créativité.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/L’argent et la créativité/b) Le lien entre économie et culture.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Les mutations récentes du capitalisme culturel/Définitions du capitalisme.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel/1995 - 2015 - Réglementation des nouveaux médias.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel/2015-2025 - Préparer le futur des communications au Canada.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel/1928-1950 - Le choix du service public.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel/Le Québec, un microcosme culturel.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel/1990 - Refonte des politiques et des lois.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Les mutations récentes du capitalisme culturel/Notes.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel/1980-2000 - La libéralisation des industries culturelles canadiennes.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel/1960-1980 - L'âge d'or des industries culturelles.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel/1950-1980 - Les arts, les lettres et les sciences au Canada.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel/1950-1980 - L'interventionnisme de l'État.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel/Rapports de tensions historiques.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/L’argent et la créativité/d) Qu'est-ce qu'est l'économie.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/L’argent et la créativité/Types de biens culturels.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/L’argent et la créativité/Les biens culturels.md",
+    "z) images/Pasted image 20260208151453.png",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/L’argent et la créativité/Les biens culturels industrialisés.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/L’argent et la créativité/Naissance de l'économie de la culture.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/L’argent et la créativité/Caractéristique des biens culturels.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/L’argent et la créativité/Les différents types de valeur.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/L’argent et la créativité/Avant l'économie de la culture.md",
+    "Untitled",
+    "z) images/Pasted image 20260207205447.png",
+    "z) images",
+    "z) images/Pasted image 20260206142755.png",
+    "z) images/Pasted image 20260206142643.png",
+    "Pasted image 20260206133617.png",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Les mutations récentes du capitalisme culturel",
+    "Travaux",
+    "Untitled 1",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/L’argent et la créativité",
+    "desktop.ini"
+  ]
+}

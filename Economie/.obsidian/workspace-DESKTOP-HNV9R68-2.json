@@ -1,0 +1,291 @@
+{
+  "main": {
+    "id": "13d97d876e3d7724",
+    "type": "split",
+    "children": [
+      {
+        "id": "1bb1aab1dc5b93bd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5d7383952578d93f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/b) Les plateformes/b) Les plateformes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "b) Les plateformes"
+            }
+          },
+          {
+            "id": "d25e6cacbc165fb4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Travaux/Modalités d’évaluation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Modalités d’évaluation"
+            }
+          },
+          {
+            "id": "48df8c1f7fe626b4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MÉDIAS ET INDUSTRIES CRÉATIVES/Portrait des industries de la création/a) Portrait des industries de la création.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "a) Portrait des industries de la création"
+            }
+          },
+          {
+            "id": "880d50f34298d7a4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/a) Plateformisation de l’économie et de la culture/Introduction.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Introduction"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2796ff3ed7aa6e7a",
+    "type": "split",
+    "children": [
+      {
+        "id": "82a0021f85570735",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6f691754fd508ffb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8a2be30d69cda24c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "société d'état",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e734a37fb0ce3e59",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 276.5
+  },
+  "right": {
+    "id": "5e0000fa53af7a5b",
+    "type": "split",
+    "children": [
+      {
+        "id": "8601eceefaba2758",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cd31cd226b82baea",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Untitled.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Untitled"
+            }
+          },
+          {
+            "id": "957c963d69e98d4a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Untitled.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Untitled"
+            }
+          },
+          {
+            "id": "1243d21bde08fb35",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "cd39219068ad215d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "0a1b1a1120adec59",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Untitled.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Untitled"
+            }
+          },
+          {
+            "id": "7dc85d282ceaf554",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "L’argent et la créativité/Qu'est-ce qu'est l'économie.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Footnotes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "48df8c1f7fe626b4",
+  "lastOpenFiles": [
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel/1928-1950 - Le choix du service public.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel/2015-2025 - Préparer le futur des communications au Canada.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/Portrait des industries de la création/a) Portrait des industries de la création.md",
+    "Conférence.md",
+    "Travaux/Modalités d’évaluation.md",
+    "Untitled.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/b) Les plateformes/b) Les plateformes.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/b) Les plateformes/Effet de réseau.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/a) Plateformisation de l’économie et de la culture/a) Plateformisation de l’économie et de la culture.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/a) Plateformisation de l’économie et de la culture/Introduction.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/Portrait des industries de la création/c) Transformation majeure (25 dernières années).md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/Portrait des industries de la création/b) Filières et Industries culturelles.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/d) Capitalisme de surveillance/d) Capitalisme de surveillance.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/La numérisation généralisée de la créativité.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/c) L'économie de l'attention/c) L'économie de l'attention.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/b) Les plateformes/Le financement croisé.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/b) Les plateformes/Les plateformes ne détiennent que très peu d'actifs.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/d) Capitalisme de surveillance/Notes com.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/c) L'économie de l'attention/Notes complete.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/Notes partie 1.md",
+    "Untitled",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/b) Les plateformes/Introduction aux plateformes.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/a) Plateformisation de l’économie et de la culture/La crise du capitalisme industriel.md",
+    "L'éclatement de la bulle internet.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/a) Plateformisation de l’économie et de la culture/L'éclatement de la bulle internet.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/a) Plateformisation de l’économie et de la culture/Le boom du .com (1995-2000).md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/a) Plateformisation de l’économie et de la culture/La création du réseau Internet.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/c) L'économie de l'attention",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/d) Capitalisme de surveillance",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/b) Les plateformes",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/a) Plateformisation de l’économie et de la culture",
+    "z) images/Pasted image 20260219185829.png",
+    "z) images/Pasted image 20260219185814.png",
+    "z) images/Pasted image 20260219185748.png",
+    "z) images/Pasted image 20260219185739.png",
+    "z) images/Pasted image 20260219185723.png",
+    "z) images/Pasted image 20260219185701.png",
+    "z) images/Pasted image 20260219185639.png",
+    "z) images/Pasted image 20260219185624.png",
+    "z) images/Pasted image 20260219185615.png",
+    "z) images/Pasted image 20260219185602.png",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/Portrait des industries de la création",
+    "z) images",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION"
+  ]
+}

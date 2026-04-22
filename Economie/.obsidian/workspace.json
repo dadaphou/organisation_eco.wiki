@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "1972174375194647",
+    "type": "split",
+    "children": [
+      {
+        "id": "93e35cf00bbeb5b0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "083e23ec74831e50",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Conférence.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Conférence"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c94536eefe4fa2fc",
+    "type": "split",
+    "children": [
+      {
+        "id": "69f2987aa1c5087e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "84b54b6ee8e0021a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d319cddbefd25397",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "26d9c7d9f91857a4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "286abdf9614a22b4",
+    "type": "split",
+    "children": [
+      {
+        "id": "80d4830b2d0e51b5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "802d836864292c4e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Les mutations récentes du capitalisme culturel/Notes.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Notes"
+            }
+          },
+          {
+            "id": "40d2d9c375c3b2cc",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Les mutations récentes du capitalisme culturel/Notes.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Notes"
+            }
+          },
+          {
+            "id": "4a0bcef9481a1e55",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "87bc80df9b65d853",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "6b70738575178ad0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Les mutations récentes du capitalisme culturel/Notes.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Notes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "083e23ec74831e50",
+  "lastOpenFiles": [
+    "Télévision.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel/2015-2025 - Préparer le futur des communications au Canada.md",
+    "Untitled.md",
+    "Untitled.base",
+    "Untitled 2.base",
+    "Untitled 4.base",
+    "Untitled 5.base",
+    "Untitled 3.base",
+    "Untitled 1.base",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/Portrait des industries de la création/a) Portrait des industries de la création.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Les mutations récentes du capitalisme culturel/Notes.md",
+    "MÉDIAS ET INDUSTRIES CRÉATIVES/La numérisation généralisée de la créativité/b) Les plateformes/b) Les plateformes.md",
+    "Travaux/Modalités d’évaluation.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Le Québec, un microcosme culturel/Libéralisme vs solidarisme.md",
+    "PERSPECTIVES SUR L'ÉCONOMIE DE LA CRÉATION/Les mutations récentes du capitalisme culturel/a) Les mutations récentes du capitalisme créatif.md"
+  ]
+}
