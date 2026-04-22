@@ -1,1 +1,1 @@
-Welcome to the organisation_eco wiki!
+Vous aller trouver l'entièreté de mes notes de cours de Organisation éco des médias à votre gauche, section "pages".
