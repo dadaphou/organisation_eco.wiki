@@ -1,1 +1,1 @@
-Vous aller trouver l'entièreté de mes notes de cours de Organisation éco des médias à votre gauche, section "pages".
+Vous aller trouver l'entièreté de mes notes de cours de Organisation éco des médias à votre gauche, section "pages". Je n'ai PAS transféré mes notes sur la 2e partie de la session.
